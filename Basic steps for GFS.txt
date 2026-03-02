@@ -1,0 +1,34 @@
+
+The first step is to creat new conda invironment 
+
+
+conda create --name env_name
+
+To activate conda environment named env_name:
+
+ conda activate env_name 
+
+the second step is to install pacages
+
+
+conda install -c conda-forge jupyter
+conda install -c conda-forge  numpy
+conda install -c conda-forge pandas
+conda install -c conda-forge siphon
+conda install -c conda-forge metpy
+conda install -c conda-forge basemap
+conda install -c conda-forge xlsxwriter
+conda install -c conda-forge xarray
+
+
+conda install -c conda-forge netCDF4
+conda install -c conda-forge Scipy
+conda install -c conda-forge pydap
+conda install -c conda-forge Scipy
+conda install -c conda-forge h5netcdf
+conda install -c conda-forge zarr
+ 
+
+then open your jupyter notebook
+
+then imprt your pakages and all things from the script that i gave to you.
